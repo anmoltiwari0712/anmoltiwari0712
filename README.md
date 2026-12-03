@@ -9,6 +9,7 @@
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/oanmoltiwari7/)
 [![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=flat-square&logo=youtube&logoColor=white)](https://www.youtube.com/@bilkulanmol)
 [![Medium](https://img.shields.io/badge/Medium-000000?style=flat-square&logo=medium&logoColor=white)](https://medium.com/@bilkulanmol)
+[![Buy Me a Coffee](https://img.shields.io/badge/Buy_Me_a_Coffee-FFDD00?style=flat-square&logo=buy-me-a-coffee&logoColor=black)](https://buymeacoffee.com/bilkulanmol)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:oanmoltiwari7@gmail.com)
 
 ---
@@ -79,6 +80,16 @@ High-retention, 3-minute architectural breakdowns of dense engineering war stori
 
 **Vellore Institute of Technology (VIT), Vellore**  
 *B.Tech in Computer Science and Engineering* `(2021 – 2025)` — **CGPA: 7.93 / 10**
+
+---
+
+## ☕ Support
+
+Everything I build is free and open. If any of my projects or tools helped you, feel free to support my work:
+
+<a href="https://buymeacoffee.com/bilkulanmol" target="_blank">
+  <img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" alt="Buy Me A Coffee" height="42" />
+</a>
 
 ---
 
