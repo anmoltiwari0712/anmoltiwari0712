@@ -7,7 +7,7 @@
 
 [![Portfolio](https://img.shields.io/badge/bilkulanmol.vercel.app-18181B?style=flat-square&logo=vercel&logoColor=white)](https://bilkulanmol.vercel.app)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/oanmoltiwari7/)
-[![LeetCode](https://img.shields.io/badge/LeetCode-FFA116?style=flat-square&logo=leetcode&logoColor=black)](https://leetcode.com/u/bilkulanmol/)
+[![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=flat-square&logo=youtube&logoColor=white)](https://www.youtube.com/@bilkulanmol)
 [![Medium](https://img.shields.io/badge/Medium-000000?style=flat-square&logo=medium&logoColor=white)](https://medium.com/@bilkulanmol)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:oanmoltiwari7@gmail.com)
 
@@ -15,7 +15,7 @@
 
 ## ⚡ About
 
-Software Engineer with production engineering experience in Python and backend systems. I build LLM applications, RAG pipelines, and third-party integrations, with a focus on API design, system architecture, and debugging across application and data layers.
+Software Engineer building backend systems, LLM applications, RAG pipelines, developer tools, and third-party integrations, with a focus on API design, system architecture, and debugging across application and data layers.
 
 > *"Learning in public and building useful things."*
 
@@ -27,46 +27,41 @@ Software Engineer with production engineering experience in Python and backend s
 | :--- | :--- |
 | **Languages** | Python, Java, C#, TypeScript / JavaScript, SQL, Bash |
 | **Backend** | REST APIs, System Design, Data Modeling, Microservices, ASP.NET Core |
-| **AI & LLM Systems** | Tool Calling / Agents, RAG Pipelines, Prompt Engineering, Gemini / OpenAI APIs |
+| **AI & LLM Systems** | LLM Integration, Tool Calling / Agents, RAG Pipelines, Prompt Engineering |
+| **Frontend & Browser** | React, Next.js, Tailwind CSS, HTML5 Canvas, Web Audio API, Chrome Extensions |
 | **Infrastructure** | Docker, PostgreSQL, Supabase, AWS, Azure, CI/CD |
-| **Practices** | Git, Production Debugging, Third-Party Integrations, Clean Architecture |
+| **Practices** | Git, Production Debugging, Third-Party API Integration, Clean Architecture |
 
 ---
 
 ## 🚀 Selected Work
 
-### 01 / [Athena](https://athena-taupe.vercel.app/) — Multi-Channel AI Customer Support Platform
+### 01 / [Graphy](https://graphyy.xyz/) — Interactive Recursion Tree Visualizer & Call Stack Simulator
+Visual recursion tracer and call stack debugger for C++, Python, and Java that transpiles recursive code client-side to render interactive execution trees and memory stack frames.
+- **Client-Side AST Transpilation:** Parses and instruments C++, Python, and Java code into sandboxed step-tracers entirely in-browser with 0ms network latency.
+- **Chalkboard Canvas & Dual-Tree Engine:** Renders hand-drawn recursion trees, directional call/return arcs, and parses LeetCode level-order `TreeNode` arrays synchronized with line-by-line execution.
+- **Tech Stack:** `TypeScript` • `React` • `HTML5 Canvas` • `AST Transpilation` • `Tailwind CSS` • `Web Workers`
+
+### 02 / [CrossFade](https://crossfadelive.vercel.app/) — Dual-Deck Audio Crossfader for YouTube Music
+A Chrome extension (Manifest V3) and dual-deck Web Audio API engine that brings seamless, gapless track transitions to YouTube Music.
+- **Dual-Deck Audio Engine:** Attaches Web Audio API gain nodes directly to playback tabs for sub-millisecond transitions across 1–12s customizable overlaps.
+- **Zero-Latency Local Processing:** Implements Equal Power and Linear acoustic fade curves 100% client-side with zero external telemetry.
+- **Tech Stack:** `Web Audio API` • `TypeScript` • `Chrome Extension` • `Dual-Deck Engine` • `React` • `Tailwind CSS`
+
+### 03 / [Athena](https://athena-taupe.vercel.app/) — Multi-Channel AI Customer Support Platform
 An autonomous customer-support platform with LLM agent workflows for order lookup, refund processing, and escalation across chat and voice.
 - **Agent Workflows:** Tool-calling LLM workflows powered by Gemini and GPT-4.1.
-- **Realtime Layer:** PostgreSQL backend with Supabase Realtime subscriptions.
-- **Voice Pipeline:** Streaming voice integrations via Bolna, Deepgram, and ElevenLabs.
-- **Tech Stack:** `Gemini` • `GPT-4.1` • `PostgreSQL` • `Supabase` • `Deepgram` • `ElevenLabs`
+- **Realtime & Voice:** PostgreSQL backend with Supabase Realtime subscriptions and voice integrations via Bolna, Deepgram, and ElevenLabs.
+- **Tech Stack:** `Gemini` • `GPT-4.1` • `PostgreSQL` • `Supabase` • `Bolna` • `Deepgram` • `ElevenLabs`
 
-### 02 / [Jobify](https://jobifyfinds.vercel.app/) — AI-Powered Browser Extension
+### 04 / [Jobify](https://jobifyfinds.vercel.app/) — AI-Powered Browser Extension
 A GenAI browser extension featuring an automated resume parser and job-match scoring engine.
-- **Matching Engine:** LLM APIs and RAG pipelines for resume-to-job matching.
-- **Detection System:** Four-layer automated ATS detection engine for seamless portal data extraction.
+- **Matching & Detection:** LLM APIs and RAG pipelines paired with a four-layer automated ATS detection engine across external portals.
 - **Tech Stack:** `LLM APIs` • `RAG Pipelines` • `Browser Extension` • `ATS Integration`
 
-### 03 / [DevDose](https://devdosee.vercel.app/) — Daily 3-Minute Architectural Reading Ritual
-High-retention, 3-minute architectural breakdowns of dense engineering war stories, production post-mortems, distributed systems whitepapers, and high-scale system designs from companies like Netflix, Uber, Discord, and Cloudflare.
-- **Focus:** System design decisions, trade-offs, and distributed systems patterns.
+### 05 / [DevDose](https://devdosee.vercel.app/) — Daily 3-Minute Architectural Reading Ritual
+High-retention, 3-minute architectural breakdowns of dense engineering war stories, production post-mortems, distributed systems whitepapers, and high-scale system designs from Netflix, Uber, Discord, Cloudflare, and Elastic.
 - **Tech Stack:** `System Design` • `Distributed Systems` • `Technical Education`
-
-### 04 / [Pixel Snitch](https://pixelsnitch.vercel.app/) — Automated UX & DOM Audit System
-A full-stack audit platform that renders arbitrary URLs using headless browsers to extract structured DOM metrics, calculate scoring, and provide prioritized engineering recommendations.
-- **Tech Stack:** `TypeScript` • `Headless Browsers` • `Background Workers` • `REST APIs`
-
----
-
-## 💼 Experience
-
-**Cognizant Technology Solutions** — *Software Engineer*  
-*Jul 2025 – Present | Bengaluru, India*
-- Debugging complex issues across application and data layers in large existing codebases.
-- Integrating third-party APIs and internal enterprise systems into production workflows.
-- Communicating technical progress with technical and non-technical stakeholders.
-- Taking ownership of ambiguous tasks in fast-moving engineering environments.
 
 ---
 
@@ -87,15 +82,10 @@ A full-stack audit platform that renders arbitrary URLs using headless browsers 
 
 ---
 
-## 📊 Activity & Problem Solving
+## 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://leetcard.jacoblin.cool/bilkulanmol?ext=heatmap" alt="LeetCode Heatmap" width="85%" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=anmoltiwari0712&show_icons=true&theme=dark&hide_border=true&count_private=true" width="48%" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=anmoltiwari0712&theme=dark&hide_border=true" width="48%" />
+  <img src="https://github-readme-stats.vercel.app/api?username=anmoltiwari0712&show_icons=true&theme=dark&hide_border=true&count_private=true" alt="Anmol Tiwari's GitHub Stats" />
 </p>
 
 ---
