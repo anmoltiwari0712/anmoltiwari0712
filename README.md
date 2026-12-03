@@ -36,7 +36,7 @@ Software Engineer building backend systems, LLM applications, RAG pipelines, dev
 
 ## 🚀 Selected Work
 
-### 01 / [Graphy](https://graphyy.xyz/) — Interactive Recursion Tree Visualizer & Call Stack Simulator
+### 01 / [Graphyy](https://graphyy.xyz/) — Interactive Recursion Tree Visualizer & Call Stack Simulator
 Visual recursion tracer and call stack debugger for C++, Python, and Java that transpiles recursive code client-side to render interactive execution trees and memory stack frames.
 - **Client-Side AST Transpilation:** Parses and instruments C++, Python, and Java code into sandboxed step-tracers entirely in-browser with 0ms network latency.
 - **Chalkboard Canvas & Dual-Tree Engine:** Renders hand-drawn recursion trees, directional call/return arcs, and parses LeetCode level-order `TreeNode` arrays synchronized with line-by-line execution.
@@ -79,14 +79,6 @@ High-retention, 3-minute architectural breakdowns of dense engineering war stori
 
 **Vellore Institute of Technology (VIT), Vellore**  
 *B.Tech in Computer Science and Engineering* `(2021 – 2025)` — **CGPA: 7.93 / 10**
-
----
-
-## 📊 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=anmoltiwari0712&show_icons=true&theme=dark&hide_border=true&count_private=true" alt="Anmol Tiwari's GitHub Stats" />
-</p>
 
 ---
 
